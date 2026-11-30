@@ -47,7 +47,7 @@ To investigate further, I modified the input:
 
 This time, the first `<h1>` tag appeared as text, while `hello` was actually rendered as an H1 heading.
 
-![Modified HTML injection payload](https://github.com/user-attachments/assets/ddead51b-7793-48f1-991e-f17d320b06e8)
+![Modified HTML injection payload](https://github.com/user-attachments/assets/b2a07eba-3324-4106-b595-e988cca44256)
 
 ![Unexpected HTML rendering](https://github.com/user-attachments/assets/1dcef6fc-8de9-4252-8a65-187c8ff917a6)
 
